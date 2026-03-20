@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    background-color: black;
+    color: white;
+    padding: 30px;
+}
+
+p {
+    background-color: green;
+    color: black;
+    padding: 30px 0 ;
+}
